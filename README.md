@@ -1,23 +1,12 @@
 # 💫 Hi 👋, I'm Shivank Tiwari
  
  || Full Stack Developer || Mern Satck Developer ||
-
-Email Me 👉 st2264860@gmail.com  For Collaboration/Project or Anything Else. 😊😊
-
-🔭 I’m currently working on: Mern Stack
-
-🌱 I’m currently learning: Full Stack Development
-
+🔭 I’m currently working on: React
+🌱 I’m currently learning: BCA (Bachlor Of Computer Application )
 👯 I’m looking to collaborate on: Any Peoject 
-
 🤔 I’m looking for help with: In Your Project
-
 💬 Ask me about: Collaboration, Tech Support
-
-📫 How to reach me: st2264860@gmail.com
-
 😄 Pronouns: Shivank Sir
-
 ⚡ Fun fact: I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
