@@ -1,12 +1,11 @@
 # 💫 Hi 👋, I'm Shivank Tiwari
  
  || Full Stack Developer || Mern Satck Developer ||
-🔭 I’m currently working on: React
+ 
 🌱 I’m currently learning: BCA (Bachlor Of Computer Application )
-👯 I’m looking to collaborate on: Any Peoject 
-🤔 I’m looking for help with: In Your Project
-💬 Ask me about: Collaboration, Tech Support
-😄 Pronouns: Shivank Sir
+
+🔭 I’m currently working on: React
+
 ⚡ Fun fact: I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
